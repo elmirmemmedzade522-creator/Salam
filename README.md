@@ -1,0 +1,2 @@
+# Salam
+Xeyirli olsun
